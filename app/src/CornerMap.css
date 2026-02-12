@@ -1,0 +1,16 @@
+
+
+.CornerMap {
+  width: 400px;
+  height: 300px;
+  border-radius: 10px;
+  transform-origin: bottom right;
+  transition: width 0.25s ease, height 0.25s ease; /*Speed of transition to expanded size*/
+
+}
+
+/*Change these dimensions for expanded size of corner map*/
+.CornerMap:hover {
+  width: 800px;
+  height: 600px;
+}
